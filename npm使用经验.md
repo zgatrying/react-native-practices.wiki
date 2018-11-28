@@ -1,0 +1,4 @@
+- npm包依赖的几种形式
+    - 版本号
+    - 指定下载的url地址
+    - 指定git仓库信息。例如git+https://git@github.com/react-native-community/react-native-camera
